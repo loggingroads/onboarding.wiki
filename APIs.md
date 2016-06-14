@@ -6,6 +6,14 @@ Leaderboards and User stats/badges
 
 https://github.com/loggingroads/osm-stats/blob/master/documentation/API.md
 
+Examples:
+
+* http://stats.loggingroads.org
+* http://stats.loggingroads.org/hashtags
+* http://stats.loggingroads.org/hashtags/logging-roads
+* http://stats.loggingroads.org/users
+* http://stats.loggingroads.org/users/kriscarle
+
 # Tasking Manager
 
 Logging Roads fork of the HOT OSM Tasking Manager
