@@ -24,19 +24,19 @@ List of tasks installed in to-fix
 URL: http://loggingroads.org:8000/tasks
 
 Example Response:
-```
+```:json
 {
-data: [
-{
-task: "loggingroadstartdates",
-attributes: {
-owner: "[null]",
-title: "",
-updated: "1443828633",
-description: ""
-}
-}
-]
+  data: [
+  {
+    task: "loggingroadstartdates",
+    attributes: {
+      owner: "[null]",
+      title: "",
+      updated: "1443828633",
+      description: ""
+    }
+  }
+  ]
 }
 ```
 
