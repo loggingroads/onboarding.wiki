@@ -12,9 +12,11 @@ Logging Roads fork of the HOT OSM Tasking Manager
 
 ## Get list of tasks
 
-## Get info for task
+## Get info for tasks
 
 # To-Fix
+
+Logging Roads fork of the OSM to-fix project
 
 ## Get list of task
 List of tasks installed in to-fix
@@ -42,6 +44,14 @@ Example Response:
 ```
 
 ## Get stats for task
-Completion stats for a to-fix task,
+Completion stats for a to-fix task
 
-Logging Roads fork of the OSM to-fix project
+### Totals
+
+URL: http://loggingroads.org:8000/count/loggingroadstartdates
+
+### Summary for date range
+
+URL: http://loggingroads.org:8000/track_stats/loggingroadstartdates/from:2015-10-03/to:2016-06-14
+
+
