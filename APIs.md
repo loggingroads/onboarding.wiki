@@ -4,9 +4,7 @@ Info on backend APIs used by this website.
 
 Leaderboards and User stats/badges
 
-## Get data for hashtags
-
-## Get data for users
+https://github.com/loggingroads/osm-stats/blob/master/documentation/API.md
 
 # Tasking Manager
 
