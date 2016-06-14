@@ -18,9 +18,12 @@ Examples:
 
 Logging Roads fork of the HOT OSM Tasking Manager
 
-## Get list of tasks
+API Documentation: https://github.com/hotosm/osm-tasking-manager2/wiki/API
 
-## Get info for tasks
+Notes:
+
+* Terminology - they call the top level task a "project" and each grid square a "task" In most cases we are querying tasking manager "projects" Once the user is inside tasking manager the will lock a grid square to activate a TM task.
+* We are in the process of updating the Logging Roads fork of tasking manager so there is a change the API will change slightly... should be resolved soon
 
 # To-Fix
 
