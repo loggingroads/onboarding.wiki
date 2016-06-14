@@ -24,7 +24,8 @@ List of tasks installed in to-fix
 URL: http://loggingroads.org:8000/tasks
 
 Example Response:
-```:json
+
+```json
 {
   data: [
   {
