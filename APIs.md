@@ -26,7 +26,7 @@ Logging Roads fork of the HOT OSM Tasking Manager
 
 Logging Roads fork of the OSM to-fix project
 
-## Get list of task
+## Get list of tasks
 List of tasks installed in to-fix
 
 (Note: this may change, need to move it behind a reverse proxy instead of using the non standard port)
