@@ -12,7 +12,7 @@ Examples:
 * http://stats.loggingroads.org/hashtags
 * http://stats.loggingroads.org/hashtags/logging-roads
 * http://stats.loggingroads.org/users
-* http://stats.loggingroads.org/users/kriscarle
+* http://stats.loggingroads.org/users/1323363
 
 # Tasking Manager
 
