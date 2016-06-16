@@ -25,6 +25,10 @@ Notes:
 * Terminology - they call the top level task a "project" and each grid square a "task" In most cases we are querying tasking manager "projects" Once the user is inside tasking manager the will lock a grid square to activate a TM task.
 * We are in the process of updating the Logging Roads fork of tasking manager so there is a change the API will change slightly... should be resolved soon
 
+Examples:
+
+* Use http://tasks.loggingroads.org
+
 # To-Fix
 
 Logging Roads fork of the OSM to-fix project
