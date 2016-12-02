@@ -7,12 +7,22 @@ Leaderboards and User stats/badges
 https://github.com/loggingroads/osm-stats/blob/master/documentation/API.md
 
 Examples:
+* http://osmstats.redcross.org/hashtags/logging-roads
+* http://osmstats.redcross.org/hashtags/logging-roads-drc (a campaign tag)
+* http://osmstats.redcross.org/hashtags/logging-roads-25 (a task tag)
+* http://osmstats.redcross.org/hashtags/logging-roads-mapathon-1 (doesn't exist yet)
 
-* http://stats.loggingroads.org
-* http://stats.loggingroads.org/hashtags
-* http://stats.loggingroads.org/hashtags/logging-roads
-* http://stats.loggingroads.org/users
-* http://stats.loggingroads.org/users/1323363
+Since osmstats has all of OSM, to get top-level summary stats for just our project we need to use the data in the "logging-roads" hashtag, here is some example code:
+
+```
+request.get('http://osmstats.redcross.org/hashtags/logging-roads', function(res){
+var data = res.body;
+var users = data.users.length;
+var edits = data.times.length;
+var roads = data.totals.roads;
+});
+```
+
 
 # Tasking Manager
 
