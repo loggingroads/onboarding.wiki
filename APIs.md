@@ -23,6 +23,25 @@ var roads = data.totals.roads;
 });
 ```
 
+# Animated Map
+
+Code at: https://github.com/loggingroads/logging-roads-animation-map
+
+The map can be used in an iframe, see page source at current loggingroads.org
+
+Optional URL Params
+
+Example: http://map.loggingroads.org/#/?hideLogo=true&hideUI=true
+
+* hideUI - hides the map navigation buttons  default: false
+* disableScroll - disables scroll/mouse wheel from zooming the map, useful if the map is not full screen default: false
+* hideLogo - default: false
+* disableInteraction - disables all map interaction default: false
+* disableScenes - disables scene animation, will just stay at first scene default: false
+* showLngLat - overlay lat/lon on top of map, mainly for debugging default: false
+* disableButtons - hides the pause button default: false
+* showResume -  shows a resume button to continue scenes after user is finished interacting with the map default: false
+
 
 # Tasking Manager
 
